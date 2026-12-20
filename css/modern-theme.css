@@ -870,6 +870,31 @@ a.agilebtn:hover {
     color: var(--lp-dark);
 }
 
+/* ---------- Modern Scroll-to-Top Button ---------- */
+#toTop {
+    width: 46px !important;
+    height: 46px !important;
+    bottom: 24px !important;
+    right: 24px !important;
+    border-radius: 50%;
+    background: var(--lp-accent) url("../images/arrow-up.svg") no-repeat center center !important;
+    background-size: 20px 20px !important;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.28);
+    border: 2px solid rgba(255, 255, 255, 0.25) !important;
+    z-index: 1020;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+#toTop:hover {
+    background-color: var(--lp-dark) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(15, 23, 42, 0.36);
+}
+
+#toTopHover {
+    display: none !important;
+}
+
 /* ---------- Responsive Tweaks ---------- */
 @media (max-width: 991px) {
     .about_text_w3l {

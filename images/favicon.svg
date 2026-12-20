@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="dropGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0f172a"/>
+  <!-- Paint droplet emblem -->
+  <path d="M32 10 C32 10, 49 28, 49 39 C49 48.5, 41.4 55, 32 55 C22.6 55, 15 48.5, 15 39 C15 28, 32 10, 32 10 Z" fill="url(#dropGrad)"/>
+  <path d="M24 38 C24 32, 28 24, 31 20" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.55"/>
+  <circle cx="39" cy="43" r="3" fill="#ffffff" opacity="0.6"/>
+</svg>

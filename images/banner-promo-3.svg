@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" width="1440" height="360" role="img" aria-label="Banner Promocional Pinturas Lorem 3">
+  <defs>
+    <linearGradient id="pbg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="360" rx="12" fill="url(#pbg3)"/>
+  <circle cx="1270" cy="100" r="200" fill="#ffffff" opacity="0.1"/>
+  <circle cx="1150" cy="310" r="140" fill="#ffffff" opacity="0.09"/>
+  <rect x="90" y="64" width="175" height="34" rx="17" fill="#ffffff" opacity="0.22"/>
+  <text x="177" y="86" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#ffffff">OBRAS CIVILES</text>
+  <text x="90" y="168" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">ACABADOS Y ESTRUCTURAS</text>
+  <text x="90" y="220" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="23" font-weight="300" fill="#d1fae5">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</text>
+  <rect x="90" y="256" width="240" height="48" rx="24" fill="#ffffff"/>
+  <text x="210" y="286" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#0f766e">PROYECTOS DEMO</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Esmalte Demo">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    <linearGradient id="can" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" rx="28" fill="url(#cbg)"/>
+  <circle cx="300" cy="360" r="210" fill="#fca5a5" opacity="0.28"/>
+  <path d="M150 205 C150 110, 450 110, 450 205" stroke="#64748b" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="140" y="195" width="320" height="395" rx="22" fill="url(#can)"/>
+  <rect x="128" y="180" width="344" height="34" rx="12" fill="#e2e8f0"/>
+  <rect x="136" y="210" width="328" height="10" fill="#94a3b8"/>
+  <rect x="160" y="252" width="280" height="290" rx="18" fill="#ffffff"/>
+  <rect x="160" y="252" width="280" height="58" rx="18" fill="#0f172a"/>
+  <rect x="160" y="290" width="280" height="20" fill="#0f172a"/>
+  <text x="300" y="289" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff">PINTURAS LOREM</text>
+  <circle cx="300" cy="378" r="46" fill="#dc2626"/>
+  <path d="M300 346 C300 346, 322 368, 322 384 C322 396, 312 406, 300 406 C288 406, 278 396, 278 384 C278 368, 300 346, 300 346 Z" fill="#ffffff" opacity="0.9"/>
+  <text x="300" y="468" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#7f1d1d">ESMALTE DEMO</text>
+  <text x="300" y="502" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#475569">Sintético Brillo · 1 Galón</text>
+  <rect x="225" y="514" width="150" height="20" rx="10" fill="#fee2e2"/>
+  <text x="300" y="529" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">LOREM IPSUM</text>
+  <text x="300" y="688" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#7f1d1d">Esmalte Sintético</text>
+  <text x="300" y="732" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="18" fill="#b91c1c">Metal y madera · Demo</text>
+  <text x="300" y="786" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#dc2626">MUESTRA PORTAFOLIO</text>
+</svg>

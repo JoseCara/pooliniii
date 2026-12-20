@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" width="1440" height="360" role="img" aria-label="Banner Promocional Pinturas Lorem 4">
+  <defs>
+    <linearGradient id="pbg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="360" rx="12" fill="url(#pbg4)"/>
+  <circle cx="1240" cy="190" r="210" fill="#ffffff" opacity="0.1"/>
+  <circle cx="140" cy="310" r="140" fill="#ffffff" opacity="0.08"/>
+  <rect x="90" y="64" width="195" height="34" rx="17" fill="#ffffff" opacity="0.22"/>
+  <text x="187" y="86" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#ffffff">MUESTRA PORTAFOLIO</text>
+  <text x="90" y="168" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">PALETA LOREM IPSUM 2026</text>
+  <text x="90" y="220" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="23" font-weight="300" fill="#f3e8ff">Excepteur sint occaecat cupidatat non proident, sunt in culpa officia.</text>
+  <rect x="90" y="256" width="240" height="48" rx="24" fill="#ffffff"/>
+  <text x="210" y="286" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#6d28d9">VER FICHA TÉCNICA</text>
+</svg>

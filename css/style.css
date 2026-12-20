@@ -219,7 +219,7 @@ p {
 }
 /*-- header styling starts here --*/
 .agileits_main{
-	background:url(../images/1.png) no-repeat center;
+	background:linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.5)), url(../images/hero-main.jpg) no-repeat center;
 	background-size:cover;
 	-webkit-background-size:cover;
 	-moz-background-size:cover;
@@ -228,11 +228,11 @@ p {
 }
 
 .hiden{ 
-	display:hidden;
+	display:none;
 }
 
 .agileits_main1{
-	background:url(../images/cover1.png) no-repeat center;
+	background:linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.52)), url(../images/about-paint.jpg) no-repeat center;
 	background-size:cover;
 	-webkit-background-size:cover;
 	-moz-background-size:cover;
@@ -241,7 +241,7 @@ p {
 }
 
 .agileits_main2{
-	background:url(../images/cover_obras.png) no-repeat center;
+	background:linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.52)), url(../images/hero-obras.jpg) no-repeat center;
 	background-size:cover;
 	-webkit-background-size:cover;
 	-moz-background-size:cover;
@@ -637,22 +637,22 @@ span.menu {
 	background-size: cover !important;
 }
 .img1 {
-	background: url(../images/portafolio2.png) center;
+	background: url(../images/gallery-01.jpg) center;
 }
  .img2 {
-	background: url(../images/portafolio4.png) center;
+	background: url(../images/gallery-02.jpg) center;
 }
 .img3 {
-	background: url(../images/portafolio5.png) center;
+	background: url(../images/gallery-03.jpg) center;
 }
 .img4 {
-	background: url(../images/portafolio3.png) center; 
+	background: url(../images/gallery-04.jpg) center; 
 }
 .img5 {
-	background: url(../images/portafolio7.png) center;
+	background: url(../images/about-paint.jpg) center;
 }
 .img6 {
-	background: url(../images/portafolio6.png) center;
+	background: url(../images/hero-obras.jpg) center;
 }
 .img_text_w3ls {
     padding: 9.15em 0;
@@ -734,9 +734,10 @@ h3.title {
 	color:#000;
 }
 .about_agileits {
-	background: url(../images/foto01.jpg) center;
+	background: url(../images/about-paint.jpg) center;
 	background-size: cover;
-	min-height: 300px;
+	min-height: 360px;
+	border-radius: 6px;
 }
 .about_main h4 {
     font-size: 2em;
@@ -1005,10 +1006,10 @@ a.agilebtn {
 /*-- section --*/ 
 .w3layouts-section {
 	text-align: center;
-	background:-webkit-linear-gradient(rgba(76, 76, 76, 0.6), rgb(18, 18, 18)), url(../images/foto02.jpg) no-repeat  center fixed;
-	background:-moz-linear-gradient(rgba(76, 76, 76, 0.6), rgb(18, 18, 18)), url(../images/foto02.jpg) no-repeat  center fixed;
-	background:-ms-linear-gradient(rgba(76, 76, 76, 0.6), rgb(18, 18, 18)), url(../images/foto02.jpg) no-repeat  center fixed;
-	background:linear-gradient(rgba(76, 76, 76, 0.6), rgb(18, 18, 18)), url(../images/foto02.jpg) no-repeat  center fixed;
+	background:-webkit-linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.78)), url(../images/bg-video.jpg) no-repeat center fixed;
+	background:-moz-linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.78)), url(../images/bg-video.jpg) no-repeat center fixed;
+	background:-ms-linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.78)), url(../images/bg-video.jpg) no-repeat center fixed;
+	background:linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.78)), url(../images/bg-video.jpg) no-repeat center fixed;
 	background-size: cover;
 }
 .w3layouts-section p {
@@ -1173,7 +1174,7 @@ a.agilebtn {
 /*-- //contact --*/
 /*-- subscribe --*/
 .subscribe {
-    background: url(../images/foto03.jpg) center;
+    background: linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.62)), url(../images/bg-subscribe.jpg) center;
     background-size: cover;
 	background-attachment: fixed;
 }
@@ -1218,7 +1219,7 @@ a.agilebtn {
 /*-- //subscribe --*/ 	
 /*-- footer --*/
 .footer {
-    background: url(../images/banner1.jpg)no-repeat center bottom fixed;
+    background: linear-gradient(rgba(15, 23, 42, 0.68), rgba(15, 23, 42, 0.68)), url(../images/hero-main.jpg) no-repeat center bottom fixed;
     background-size: cover;
     padding: 5em 0 0;
 }
@@ -1876,4 +1877,112 @@ a.fa.fa-dribbble.icon.icon-border.dribbble:hover {
 }
 
 /* -- //Responsive code -- */
+
+/* -- Portfolio Demo Enhancements -- */
+.banner_text_w3layouts {
+	padding: 11em 0 12em;
+}
+.banner_text_w3layouts h3 {
+	text-shadow: 0 3px 16px rgba(0, 0, 0, 0.45);
+}
+.banner_text_w3layouts p {
+	text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+.center.slider .slick-slide {
+	padding: 8px;
+}
+.center.slider .slick-slide img {
+	border-radius: 10px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+.lazy.slider img {
+	width: 100%;
+	border-radius: 10px;
+}
+.gallery_grid .grid-1 img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+.grid-1 .w3agile-text {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.grid-1 .w3agile-text h5,
+.w3agile-text.w3agile-text-small h5,
+.grid_w3l .w3agile-text h5 {
+	padding: 0 !important;
+	margin: 0;
+}
+.demo-video-placeholder {
+	background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+	color: #ffffff;
+	padding: 4em 2em;
+	text-align: center;
+	border-radius: 6px;
+}
+.demo-video-placeholder i {
+	font-size: 3.5em;
+	color: #f59e0b;
+	margin-bottom: 0.35em;
+}
+.demo-video-placeholder p {
+	color: #e2e8f0;
+	margin-top: 0.5em;
+}
+.demo-alert {
+	display: none;
+	margin-top: 1em;
+	padding: 0.8em 1em;
+	border-radius: 4px;
+	background: #ffffff;
+	color: #155724;
+	font-family: 'Poppins', sans-serif;
+	font-size: 0.95em;
+	font-weight: 500;
+}
+.subpage-banner .banner_text_w3layouts {
+	padding: 6.5em 0 7em;
+}
+.tech-panel-banner {
+	border-radius: 8px;
+	padding: 1.8em 2em;
+	margin-bottom: 1.8em;
+	color: #ffffff;
+}
+.tech-panel-banner h3 {
+	color: #ffffff !important;
+	margin: 0 0 0.35em;
+	font-weight: 700;
+}
+.tech-panel-banner p {
+	color: rgba(255, 255, 255, 0.9);
+	margin: 0;
+}
+.tech-table {
+	margin: 1em 0 1.8em;
+	background: #ffffff;
+	font-family: 'Poppins', sans-serif;
+}
+.tech-table th {
+	background: #0f172a;
+	color: #ffffff;
+}
+#accordion .panel-heading {
+	background-color: #f8fafc;
+	padding: 14px 18px;
+}
+#accordion .panel-title a {
+	color: #0f172a;
+	font-weight: 600;
+	display: block;
+}
+#accordion .panel-body h4 {
+	font-size: 1.15em;
+	color: #0f172a;
+	font-weight: 700;
+	margin: 1.2em 0 0.6em;
+}
+
 

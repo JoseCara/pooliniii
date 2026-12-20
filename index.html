@@ -8,86 +8,81 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 <html lang="es">
 <head>
 <title>Pinturas Lorem | Demo de Portafolio</title>
-<!-- custom-theme -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="keywords" content="lorem ipsum, pinturas, recubrimientos, obras civiles, portafolio, demostración" />
 <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <link rel="shortcut icon" href="images/favicon.svg">
-<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
-		function hideURLbar(){ window.scrollTo(0,1); } </script>
-<!-- //custom-theme -->
 <script type="text/javascript" src="js/jquery-1.11.1.min.js"></script>
-<!-- stylesheet -->
+<!-- stylesheets -->
 <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
 <link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
 <link href="slick/slick.css" rel="stylesheet" type="text/css" media="all" />
 <link href="slick/slick-theme.css" rel="stylesheet" type="text/css" media="all" />
-<!-- //stylesheet -->
+<link href="css/modern-theme.css" rel="stylesheet" type="text/css" media="all" />
 <!-- online fonts -->
 <link href="https://fonts.googleapis.com/css?family=Poiret+One" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Dancing+Script" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
-<!-- //online fonts -->
-<!-- font-awesome-icons -->
 <link href="css/font-awesome.css" type="text/css" rel="stylesheet">
-<!-- //font-awesome-icons -->
 </head>
 <body>
-<div class="agileits_main">
-<!-- menu -->
+<div class="agileits_main" id="inicio">
+<!-- centered menu -->
 <nav class="navbar navbar-inverse">
 	<div class="container">
-		<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-				<span class="sr-only">Toggle navigation</span>
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+				<span class="sr-only">Abrir menú</span>
 				<span class="icon-bar"></span>
 				<span class="icon-bar"></span>
 				<span class="icon-bar"></span>
-		</button>
-	<div class="collapse navbar-collapse top-nav w3l" id="bs-example-navbar-collapse-1">
-		<ul class="nav navbar-nav linkEffects linkHoverEffect_11 custom-menu">
-			<li><a href="#team" class="scroll"><span>Productos</span></a></li>
-			<li><a href="#about" class="scroll"><span>Nosotros</span></a></li>
+			</button>
+		</div>
+		<div class="collapse navbar-collapse top-nav w3l" id="bs-example-navbar-collapse-1">
+			<ul class="nav navbar-nav custom-menu">
+				<li class="agile_active">
+					<a href="#inicio" class="scroll navbar-brand-pill">
+						<img src="images/favicon.svg" alt="Pinturas Lorem"> Pinturas Lorem
+					</a>
+				</li>
+				<li><a href="#productos" class="scroll"><span>Productos</span></a></li>
+				<li><a href="#paleta" class="scroll"><span>Paleta</span></a></li>
+				<li><a href="#gallery" class="scroll"><span>Galería</span></a></li>
+				<li><a href="#about" class="scroll"><span>Nosotros</span></a></li>
 
-			<li class="dropdown">
-				<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Síguenos <span class="caret"></span></a>
-				<ul class="dropdown-menu">
-				  <li><a href="#contact" onclick="alert('Red social en modo demostración (portafolio).'); return false;">Instagram</a></li>
-				  <li><a href="#contact" onclick="alert('Red social en modo demostración (portafolio).'); return false;">Facebook</a></li>
-				</ul>
-			</li>
+				<li class="dropdown">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Ficha Técnica <span class="caret"></span></a>
+					<ul class="dropdown-menu">
+						<li><a href="ficha-tecnica.html#collapseOne">Vinilo Tipo 1</a></li>
+						<li><a href="ficha-tecnica.html#collapseTwo">Vinilo Tipo 2</a></li>
+						<li><a href="ficha-tecnica.html#collapseThree">Vinilo Tipo 3</a></li>
+						<li><a href="ficha-tecnica.html#collapseFour">Barniz Protector</a></li>
+						<li><a href="ficha-tecnica.html#collapseFive">Esmalte Sintético</a></li>
+						<li><a href="ficha-tecnica.html#collapseSix">Anticorrosivo</a></li>
+					</ul>
+				</li>
 
-			<li class="dropdown">
-				<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Ficha Técnica <span class="caret"></span></a>
-				<ul class="dropdown-menu">
-					<li><a href="ficha-tecnica.html#collapseOne">Ficha Técnica Vinilo Tipo 1</a></li>
-					<li><a href="ficha-tecnica.html#collapseTwo">Ficha Técnica Vinilo Tipo 2</a></li>
-					<li><a href="ficha-tecnica.html#collapseThree">Ficha Técnica Vinilo Tipo 3</a></li>
-					<li><a href="ficha-tecnica.html#collapseFour">Ficha Técnica Barniz</a></li>
-					<li><a href="ficha-tecnica.html#collapseFive">Ficha Técnica Esmalte</a></li>
-					<li><a href="ficha-tecnica.html#collapseSix">Ficha Técnica Anticorrosivo</a></li>
-				</ul>
-			</li>
+				<li class="dropdown">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Obras Civiles <span class="caret"></span></a>
+					<ul class="dropdown-menu">
+						<li><a href="obras.html">Cielo Falso</a></li>
+						<li><a href="obras.html">Cubiertas</a></li>
+						<li><a href="obras.html">Canales</a></li>
+						<li><a href="obras.html">Fachadas</a></li>
+						<li><a href="obras.html">Diseños Personalizados</a></li>
+						<li><a href="obras.html">Estructuras</a></li>
+					</ul>
+				</li>
 
-			<li class="dropdown">
-				<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Obras Civiles <span class="caret"></span></a>
-				<ul class="dropdown-menu">
-					<li><a href="obras.html">Cielo Falso</a></li>
-					<li><a href="obras.html">Cubiertas</a></li>
-					<li><a href="obras.html">Canales</a></li>
-					<li><a href="obras.html">Fachadas</a></li>
-					<li><a href="obras.html">Diseños Personalizados</a></li>
-					<li><a href="obras.html">Estructuras</a></li>
-				</ul>
-			</li>
-
-			<li><a href="#contact" class="scroll"><span>Contacto</span></a></li>
-		</ul>
-	</div>
+				<li><a href="#contact" class="scroll nav-cta-btn">Cotizar</a></li>
+			</ul>
+		</div>
 	</div>
 </nav>
-<!-- //menu -->
-<!-- banner -->
+<!-- //centered menu -->
+
+<!-- hero banner -->
 <div class="w3_banner">
 	<div class="container">
 		<div class="slider">
@@ -95,16 +90,26 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 			   <ul class="rslides callbacks callbacks1 md1" id="slider4">
 					<li>
 						<div class="banner_text_w3layouts">
-					        <h3>Pinturas Lorem</h3>
+							<div class="hero-badge">Línea Arquitectónica &amp; Industrial · Demo</div>
+					        <h3>Color, acabado y protección duradera</h3>
 							<span></span>
-							<p>Lorem ipsum dolor sit amet · Color y protección de muestra</p>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Soluciones en recubrimientos, acabados y obras civiles para proyectos modernos.</p>
+							<div class="hero-actions">
+								<a href="#productos" class="btn-lp-primary scroll">Explorar Productos</a>
+								<a href="ficha-tecnica.html" class="btn-lp-outline">Ver Fichas Técnicas</a>
+							</div>
 						</div>
 					</li>
 					<li>
 						<div class="banner_text_w3layouts">
-							<h3>Acabados Demo</h3>
+							<div class="hero-badge">Paleta de Muestra · Portafolio</div>
+							<h3>Transforma cada espacio con precisión</h3>
 							<span></span>
-							<p>Sed do eiusmod tempor incididunt ut labore et dolore</p>
+							<p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Alto cubrimiento, secado rápido y asesoría técnica de demostración.</p>
+							<div class="hero-actions">
+								<a href="#paleta" class="btn-lp-primary scroll">Probar Paleta de Colores</a>
+								<a href="obras.html" class="btn-lp-outline">Ver Obras Civiles</a>
+							</div>
 						</div>
 					</li>
 				</ul>
@@ -116,7 +121,8 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 				auto: true,
 				pager: true,
 				nav: true,
-				speed: 500,
+				speed: 600,
+				timeout: 5500,
 				namespace: "callbacks"
 			  });
 			});
@@ -124,13 +130,165 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 	   </div>
 	</div>
 </div>
-<!-- //banner -->
+<!-- //hero banner -->
 </div>
+
+<!-- value proposition strip -->
+<section class="lp-benefits-strip">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3 col-sm-6">
+				<div class="lp-benefit-card">
+					<div class="lp-benefit-icon"><i class="fa fa-paint-brush" aria-hidden="true"></i></div>
+					<h4>+120 Tonos Demo</h4>
+					<p>Lorem ipsum dolor sit amet, paletas arquitectónicas y mezclas a medida.</p>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="lp-benefit-card">
+					<div class="lp-benefit-icon"><i class="fa fa-shield" aria-hidden="true"></i></div>
+					<h4>Alto Cubrimiento</h4>
+					<p>Consectetur adipiscing elit, excelente rendimiento y máxima lavabilidad.</p>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="lp-benefit-card">
+					<div class="lp-benefit-icon"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
+					<h4>Secado Rápido</h4>
+					<p>Sed do eiusmod tempor incididunt para entregas ágiles en interiores.</p>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="lp-benefit-card">
+					<div class="lp-benefit-icon"><i class="fa fa-building-o" aria-hidden="true"></i></div>
+					<h4>Obras Civiles</h4>
+					<p>Ut enim ad minim veniam, acabados en fachadas, cubiertas y cielo falso.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //value proposition strip -->
+
+<!-- products -->
+<section class="lp-products-section" id="productos">
+	<div class="container">
+		<div class="lp-section-header">
+			<span class="lp-kicker">Catálogo de Muestra</span>
+			<h3 class="title2">Nuestros Productos</h3>
+			<p>Selecciona cualquier producto para consultar su ficha técnica demostrativa y especificaciones.</p>
+		</div>
+		<section class="center slider">
+			<div>
+			  <a href="ficha-tecnica.html#collapseOne"><img class="img-responsive" src="images/producto-01.svg" alt="Vinilo Tipo 1 Demo"></a>
+			</div>
+			<div>
+			  <a href="ficha-tecnica.html#collapseTwo"><img class="img-responsive" src="images/producto-02.svg" alt="Vinilo Tipo 2 Demo"></a>
+			</div>
+			<div>
+			  <a href="ficha-tecnica.html#collapseThree"><img class="img-responsive" src="images/producto-03.svg" alt="Vinilo Tipo 3 Demo"></a>
+			</div>
+			<div>
+			  <a href="ficha-tecnica.html#collapseFour"><img class="img-responsive" src="images/producto-04.svg" alt="Barniz Demo"></a>
+			</div>
+			<div>
+			  <a href="ficha-tecnica.html#collapseFive"><img class="img-responsive" src="images/producto-05.svg" alt="Esmalte Demo"></a>
+			</div>
+			<div>
+			  <a href="ficha-tecnica.html#collapseSix"><img class="img-responsive" src="images/producto-06.svg" alt="Anticorrosivo Demo"></a>
+			</div>
+		</section>
+	</div>
+</section>
+<!-- //products -->
+
+<!-- interactive color palette -->
+<section class="lp-palette-section" id="paleta">
+	<div class="container">
+		<div class="lp-section-header">
+			<span class="lp-kicker">Selector Interactivo</span>
+			<h3 class="title">Paleta de Colores Demo</h3>
+			<p>Haz clic en cada tono para previsualizar acabados arquitectónicos y usos recomendados.</p>
+		</div>
+		<div class="lp-palette-box">
+			<div class="row" style="margin: 0;">
+				<div class="col-md-5" style="padding: 0;">
+					<div class="lp-palette-preview" id="palette-preview" style="background-color: #134e4a;">
+						<span class="lp-palette-preview-badge" id="palette-code">#134E4A · MATE</span>
+						<h4 id="palette-name">Verde Petróleo</h4>
+						<p id="palette-desc">Ideal para muros de acento en salas, estudios y oficinas modernas. Lorem ipsum dolor sit amet.</p>
+					</div>
+				</div>
+				<div class="col-md-7 lp-palette-controls">
+					<h4 style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Explora tonos destacados</h4>
+					<p style="margin: 0; font-size: 0.9em;">Combinación inspirada en arquitectura contemporánea y pigmentos minerales.</p>
+					<div class="lp-swatch-grid">
+						<button type="button" class="lp-swatch-btn active" data-color="#134e4a" data-name="Verde Petróleo" data-code="#134E4A · MATE" data-desc="Ideal para muros de acento en salas, estudios y oficinas modernas. Lorem ipsum dolor sit amet.">
+							<span class="lp-swatch-dot" style="background: #134e4a;"></span>
+							<span class="lp-swatch-label">Verde Petróleo<span class="lp-swatch-code">#134E4A</span></span>
+						</button>
+						<button type="button" class="lp-swatch-btn" data-color="#e06d1b" data-name="Terracota Cálido" data-code="#E06D1B · SATÍN" data-desc="Aporta calidez y carácter en fachadas, comedores y espacios creativos. Consectetur adipiscing elit.">
+							<span class="lp-swatch-dot" style="background: #e06d1b;"></span>
+							<span class="lp-swatch-label">Terracota<span class="lp-swatch-code">#E06D1B</span></span>
+						</button>
+						<button type="button" class="lp-swatch-btn" data-color="#1d4ed8" data-name="Azul Cobalto" data-code="#1D4ED8 · BRILLO" data-desc="Recomendado para detalles arquitectónicos, puertas metálicas y mobiliario. Sed do eiusmod tempor.">
+							<span class="lp-swatch-dot" style="background: #1d4ed8;"></span>
+							<span class="lp-swatch-label">Azul Cobalto<span class="lp-swatch-code">#1D4ED8</span></span>
+						</button>
+						<button type="button" class="lp-swatch-btn" data-color="#d97706" data-name="Ocre Solar" data-code="#D97706 · MATE" data-desc="Tono luminoso perfecto para áreas sociales, recibidores y comercios. Ut enim ad minim veniam.">
+							<span class="lp-swatch-dot" style="background: #d97706;"></span>
+							<span class="lp-swatch-label">Ocre Solar<span class="lp-swatch-code">#D97706</span></span>
+						</button>
+						<button type="button" class="lp-swatch-btn" data-color="#334155" data-name="Gris Grafito" data-code="#334155 · INDUSTRIAL" data-desc="Acabado sobrio para estructuras metálicas, cubiertas y exteriores. Duis aute irure dolor.">
+							<span class="lp-swatch-dot" style="background: #334155;"></span>
+							<span class="lp-swatch-label">Gris Grafito<span class="lp-swatch-code">#334155</span></span>
+						</button>
+						<button type="button" class="lp-swatch-btn" data-color="#5c7c66" data-name="Verde Salvia" data-code="#5C7C66 · SUAVE" data-desc="Equilibrio natural para dormitorios, salas minimalistas y cielorrasos. Excepteur sint occaecat.">
+							<span class="lp-swatch-dot" style="background: #5c7c66;"></span>
+							<span class="lp-swatch-label">Verde Salvia<span class="lp-swatch-code">#5C7C66</span></span>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //interactive color palette -->
+
+<!-- promo banners -->
+<div class="team agileits-w3layouts" id="team">
+	<div class="container">
+		<div class="team-w3ls">
+			<div class="col-md-12 col-sm-12 col-xs-12 team-grid w3_agileits">
+				<section class="lazy slider" data-sizes="50vw">
+					<div>
+					  <img class="img-responsive" src="images/banner-promo-1.svg" alt="Banner promocional demo 1">
+					</div>
+					<div>
+						<img class="img-responsive" src="images/banner-promo-2.svg" alt="Banner promocional demo 2">
+					</div>
+					<div>
+						<img class="img-responsive" src="images/banner-promo-3.svg" alt="Banner promocional demo 3">
+					</div>
+					<div>
+						<img class="img-responsive" src="images/banner-promo-4.svg" alt="Banner promocional demo 4">
+					</div>
+				</section>
+			</div>
+			<div class="clearfix"> </div>
+		</div>
+	</div>
+</div>
+<!-- //promo banners -->
 
 <!-- gallery -->
 <div class="gallery_wthree" id="gallery">
 	<div class="container">
-		 <h3 class="title">Galería</h3>
+		 <div class="lp-section-header">
+			<span class="lp-kicker">Inspiración Visual</span>
+			<h3 class="title">Galería de Acabados</h3>
+			<p>Lorem ipsum dolor sit amet, ejemplos ficticios de interiores, fachadas y muestras de color.</p>
+		 </div>
 		 <div class="gallery_grid agileits_w3layouts">
 		   <div class="col-md-6 col-sm-6 col-xs-6 grid_w3">
 			   <div class="grid-1">
@@ -192,76 +350,34 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 			  <div class="clearfix"></div>
 		   </div>
 		   <div class="clearfix"></div>
-		 </div><br/><br/>
-		 <a href="obras.html" class="btn btn-success botones text-center">Ver Más</a>
+		 </div>
+		 <div class="gallery-cta-wrap">
+			<a href="obras.html" class="btn-lp-primary">Ver Proyectos de Obras Civiles</a>
+		 </div>
    </div>
 </div>
 <!-- //gallery -->
 
-<!-- promo banners -->
-<div class="team agileits-w3layouts" id="team">
-	<div class="container">
-		<div class="team-w3ls">
-			<div class="col-md-12 col-sm-12 col-xs-12 team-grid w3_agileits">
-				<section class="lazy slider" data-sizes="50vw">
-					<div>
-					  <img class="img-responsive" src="images/banner-promo-1.svg" alt="Banner promocional demo 1">
-					</div>
-					<div>
-						<img class="img-responsive" src="images/banner-promo-2.svg" alt="Banner promocional demo 2">
-					</div>
-					<div>
-						<img class="img-responsive" src="images/banner-promo-3.svg" alt="Banner promocional demo 3">
-					</div>
-					<div>
-						<img class="img-responsive" src="images/banner-promo-4.svg" alt="Banner promocional demo 4">
-					</div>
-				</section>
-			</div>
-			<div class="clearfix"> </div>
-		</div>
-	</div>
-</div>
-<!-- //promo banners -->
-
-<!-- products -->
-<div class="container">
-	<h3 class="title2">Productos</h3>
-	<section class="center slider">
-		<div>
-		  <a href="ficha-tecnica.html#collapseOne"><img class="img-responsive" src="images/producto-01.svg" alt="Vinilo Tipo 1 Demo"></a>
-		</div>
-		<div>
-		  <a href="ficha-tecnica.html#collapseTwo"><img class="img-responsive" src="images/producto-02.svg" alt="Vinilo Tipo 2 Demo"></a>
-		</div>
-		<div>
-		  <a href="ficha-tecnica.html#collapseThree"><img class="img-responsive" src="images/producto-03.svg" alt="Vinilo Tipo 3 Demo"></a>
-		</div>
-		<div>
-		  <a href="ficha-tecnica.html#collapseFour"><img class="img-responsive" src="images/producto-04.svg" alt="Barniz Demo"></a>
-		</div>
-		<div>
-		  <a href="ficha-tecnica.html#collapseFive"><img class="img-responsive" src="images/producto-05.svg" alt="Esmalte Demo"></a>
-		</div>
-		<div>
-		  <a href="ficha-tecnica.html#collapseSix"><img class="img-responsive" src="images/producto-06.svg" alt="Anticorrosivo Demo"></a>
-		</div>
-	</section>
-</div>
-<!-- //products -->
-
 <!-- about -->
 <div class="about_agileinfo" id="about">
   <div class="container">
-      <h3 class="title">Nuestra Inspiración</h3>
+      <div class="lp-section-header">
+		<span class="lp-kicker">Quiénes Somos</span>
+		<h3 class="title">Nuestra Inspiración</h3>
+		<p>Lorem ipsum dolor sit amet, compromiso con el diseño, la calidad y el acabado duradero.</p>
+      </div>
 	  <div class="about_main">
-		  <div class="col-md-6 col-sm-6 col-xs-12 about_agileits"></div>
-		  <div class="col-md-6 col-sm-6 col-xs-12 about_text_w3l">
-			<h2>MISIÓN</h2><br>
-			<p class="text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><br>
+		  <div class="col-md-6 col-sm-12 col-xs-12 about_agileits"></div>
+		  <div class="col-md-6 col-sm-12 col-xs-12 about_text_w3l">
+			<div class="about-pillar">
+				<h2><i class="fa fa-bullseye" style="color: #0f766e; margin-right: 8px;"></i>MISIÓN</h2>
+				<p class="text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+			</div>
 
-			<h2>VISIÓN</h2><br>
-			<p class="text-justify">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus, nulla gravida orci a odio.</p>
+			<div class="about-pillar pillar-vision">
+				<h2><i class="fa fa-eye" style="color: #e06d1b; margin-right: 8px;"></i>VISIÓN</h2>
+				<p class="text-justify">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+			</div>
 		  </div>
 		  <div class="clearfix"></div>
 	  </div>
@@ -291,56 +407,59 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 </div>
 <!-- //Video Modal -->
 
-<!-- section -->
+<!-- video section -->
 <div class="w3layouts-section" id="blog">
 	<div class="container">
+		<span class="lp-kicker" style="color: #fde68a;">Experiencia Visual</span>
 		<h3 class="title">Conoce Nuestro Trabajo</h3>
 		<p>Video Institucional · Lorem Ipsum Demo</p>
 		<a href="#myModal" class="agilebtn" data-toggle="modal" data-target="#myModal"><span>Ver Video</span></a>
 	</div>
 </div>
-<!-- //section -->
+<!-- //video section -->
 
 <!-- contact -->
 <div class="contact-w3-agileits" id="contact">
 	<div class="contact-main">
-		<div class="col-md-7 col-sm-7 col-xs-12 contact-right-w3l">
+		<div class="col-md-7 col-sm-12 col-xs-12 contact-right-w3l">
+			<h3 class="contact-section-heading">Solicita tu cotización demo</h3>
+			<p class="contact-section-sub">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Completa el formulario de prueba.</p>
 			<form onsubmit="enviarDemo(event, '#contact-alert')">
 				<input type="text" class="name" name="first_name" placeholder="Primer Nombre" required>
-				<input type="text" class="name" name="last_name" placeholder="Segundo Nombre" required>
+				<input type="text" class="name" name="last_name" placeholder="Apellido" required>
 				<input type="email" class="name" name="email" placeholder="Correo Electrónico" required>
-				<input type="text" class="name" name="subject" placeholder="Asunto" required>
-				<textarea placeholder="Mensaje" required></textarea>
+				<input type="text" class="name" name="subject" placeholder="Asunto / Producto" required>
+				<textarea placeholder="Cuéntanos sobre tu proyecto de muestra..." required></textarea>
 				<input type="submit" value="ENVIAR MENSAJE">
 				<div id="contact-alert" class="demo-alert">Modo demostración: formulario validado correctamente (no se envió ningún dato real).</div>
 			</form>
 		</div>
-		<div class="col-md-5 col-sm-5 col-xs-12 contact-left-w3ls">
+		<div class="col-md-5 col-sm-12 col-xs-12 contact-left-w3ls">
 			<div class="mail contact-grid-agileinfo">
-				<div class="col-md-1 col-sm-2 col-xs-2 contact-icon-wthree">
+				<div class="col-md-2 col-sm-2 col-xs-2 contact-icon-wthree">
 					<span class="glyphicon glyphicon-envelope" aria-hidden="true"></span>
 				</div>
-				<div class="col-md-11 col-sm-9 col-xs-9 contact-text-agileinfo">
+				<div class="col-md-10 col-sm-10 col-xs-10 contact-text-agileinfo">
 					<h4>Email</h4>
 					<p><a href="mailto:contacto@pinturaslorem.example">contacto@pinturaslorem.example</a></p>
 				</div>
 				<div class="clearfix"></div>
 			</div>
 			<div class="call contact-grid-agileinfo">
-				<div class="col-md-1 col-sm-2 col-xs-2 contact-icon-wthree">
+				<div class="col-md-2 col-sm-2 col-xs-2 contact-icon-wthree">
 					<span class="glyphicon glyphicon-phone" aria-hidden="true"></span>
 				</div>
-				<div class="col-md-11 col-sm-9 col-xs-9 contact-text-agileinfo">
+				<div class="col-md-10 col-sm-10 col-xs-10 contact-text-agileinfo">
 					<h4>Teléfono</h4>
 					<p>+00 000 000 0000</p>
 				</div>
 				<div class="clearfix"></div>
 			</div>
 			<div class="visit contact-grid-agileinfo">
-				<div class="col-md-1 col-sm-2 col-xs-2 contact-icon-wthree">
+				<div class="col-md-2 col-sm-2 col-xs-2 contact-icon-wthree">
 					<span class="glyphicon glyphicon-home" aria-hidden="true"></span>
 				</div>
-				<div class="col-md-11 col-sm-9 col-xs-9 contact-text-agileinfo">
+				<div class="col-md-10 col-sm-10 col-xs-10 contact-text-agileinfo">
 					<h4>Dirección</h4>
 					<p>Av. Ejemplo #10-20, Ciudad Demo, País Ficticio.</p>
 				</div>
@@ -355,39 +474,46 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 <!-- subscribe -->
 <div class="subscribe w3_agile">
  <div class="container">
-    <h3 class="title text-center">Suscríbete</h3>
+    <h3 class="title text-center">Recibe novedades y paletas</h3>
 	<div class="subscribe-wthree">
 		<form onsubmit="enviarDemo(event, '#subscribe-alert')">
-			<input type="email" placeholder="Correo Electrónico" required>
-			<input type="submit" value="suscribirse" class="botton">
-			<div id="subscribe-alert" class="demo-alert">Modo demostración: suscripción de prueba registrada.</div>
+			<input type="email" placeholder="Tu correo electrónico" required>
+			<input type="submit" value="Suscribirse" class="botton">
+			<div id="subscribe-alert" class="demo-alert" style="width: 100%;">Modo demostración: suscripción de prueba registrada.</div>
 		</form>
 	</div>
  </div>
 </div>
 <!-- //subscribe -->
 
-<!-- copy-right -->
+<!-- footer -->
 <div class="copy-right agileits-w3layouts">
 	<div class="container">
-		<div class="social-icons agileits">
-			<ul>
-				<li><a href="#contact" class="fa fa-facebook icon icon-border facebook" onclick="alert('Red social en modo demostración.'); return false;"> </a></li>
-				<li><a href="#contact" class="fa fa-youtube-play icon icon-border googleplus" onclick="alert('Red social en modo demostración.'); return false;"> </a></li>
-				<li><a href="#contact" class="fa fa-instagram icon icon-border googleplus" onclick="alert('Red social en modo demostración.'); return false;"> </a></li>
-			</ul>
-			<div class="clearfix"> </div>
-		</div>
+		<ul class="lp-social-links">
+			<li><a href="#contact" aria-label="Facebook Demo" onclick="alert('Red social en modo demostración.'); return false;"><i class="fa fa-facebook"></i></a></li>
+			<li><a href="#contact" aria-label="YouTube Demo" onclick="alert('Red social en modo demostración.'); return false;"><i class="fa fa-youtube-play"></i></a></li>
+			<li><a href="#contact" aria-label="Instagram Demo" onclick="alert('Red social en modo demostración.'); return false;"><i class="fa fa-instagram"></i></a></li>
+		</ul>
 		<p>© <span id="fecha"></span> Pinturas Lorem (Demo de Portafolio). Todos los derechos reservados | Template base by <a href="http://w3layouts.com" target="_blank" rel="noopener">W3layouts</a></p>
 	</div>
 </div>
-<!-- //copy-right -->
+<!-- //footer -->
 
 <script src="js/jquery.mobile.custom.min.js"></script>
 <script src="js/jquery.cm-overlay.js"></script>
 <script>
 	$(document).ready(function(){
 		$('.cm-overlay').cmOverlay();
+
+		// Interactive Color Palette Swatch Selector
+		$('.lp-swatch-btn').on('click', function() {
+			$('.lp-swatch-btn').removeClass('active');
+			$(this).addClass('active');
+			$('#palette-preview').css('background-color', $(this).data('color'));
+			$('#palette-name').text($(this).data('name'));
+			$('#palette-code').text($(this).data('code'));
+			$('#palette-desc').text($(this).data('desc'));
+		});
 	});
 </script>
 <script type="text/javascript" src="js/move-top.js"></script>
@@ -398,7 +524,7 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 			event.preventDefault();
 			var target = $(this.hash);
 			if (target.length) {
-				$('html,body').animate({scrollTop: target.offset().top}, 1000);
+				$('html,body').animate({scrollTop: target.offset().top - 64}, 800);
 			}
 		});
 		$().UItoTop({ easingType: 'easeOutQuart' });
@@ -418,7 +544,7 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 <script type="text/javascript">
 	$(".center").slick({
 		autoplay: true,
-		autoplaySpeed: 2500,
+		autoplaySpeed: 2800,
 		dots: true,
 		infinite: true,
 		centerMode: true,
@@ -432,7 +558,7 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 	});
 	$(".lazy").slick({
 		autoplay: true,
-		autoplaySpeed: 4000,
+		autoplaySpeed: 4200,
 		dots: true,
 		infinite: true
 	});
